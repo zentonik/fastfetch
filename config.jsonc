@@ -9,29 +9,29 @@
         }
     },
     "display": {
-        "separator": " ➔ ",
+        "separator": " › ",
         "color": {
             "keys": "magenta",
             "title": "magenta"
         },
         "key": {
-            "width": 10
+            "width": 13
         }
-    },
+},
     "modules": [
         "title",
         "separator",
-        { "type": "os", "key": "OS" },
-        { "type": "kernel", "key": "Kernel" },
-        { "type": "uptime", "key": "Uptime" },
-        { "type": "packages", "key": "Packages" },
-        { "type": "shell", "key": "Shell" },
-        { "type": "wm", "key": "WM" },
-        { "type": "terminal", "key": "Terminal" },
-        { "type": "cpu", "key": "CPU", "format": "{name} ({cores-physical}C/{cores-logical}T)" },
-        { "type": "gpu", "key": "GPU" },
-        { "type": "memory", "key": "Memory", "percent": { "type": 3 } },
-        { "type": "disk", "key": "Disk" },
+        { "type": "os", "key": "╭─ OS" },
+        { "type": "kernel", "key": "│  Kernel" },
+        { "type": "uptime", "key": "│  Uptime" },
+        { "type": "packages", "key": "│  Packages" },
+        { "type": "shell", "key": "│  Shell" },
+        { "type": "wm", "key": "│  WM" },
+        { "type": "terminal", "key": "│  Terminal" },
+        { "type": "cpu", "key": "│  CPU", "format": "{name} ({cores-physical}C/{cores-logical}T)" },
+        { "type": "gpu", "key": "│  GPU" },
+        { "type": "memory", "key": "│  Memory", "percent": { "type": 3 } },
+        { "type": "disk", "key": "╰─ Disk" },
         "break",
         "colors"
     ]
