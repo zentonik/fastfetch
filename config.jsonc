@@ -31,7 +31,7 @@
         { "type": "cpu", "key": "│  CPU", "format": "{name} ({cores-physical}C/{cores-logical}T)" },
         { "type": "gpu", "key": "│  GPU" },
         { "type": "memory", "key": "│  Memory", "percent": { "type": 3 } },
-        { "type": "disk", "key": "╰─ Disk" },
+        { "type": "disk", "key": "╰─ Disk", "folders": "/" },
         "break",
         "colors"
     ]
